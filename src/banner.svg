@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="T-Crypt, Trevin Tindall">
+  <defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0 L0 0 L0 64" fill="none" stroke="#1E2A30" stroke-width="1" opacity="0.5"/></pattern></defs>
+  <rect width="1280" height="320" fill="#0A0F12"/><rect width="1280" height="320" fill="url(#grid)"/>
+  <line x1="0" y1="48" x2="1280" y2="48" stroke="#1E2A30"/><line x1="0" y1="264" x2="1280" y2="264" stroke="#1E2A30"/>
+  <text x="56" y="32" fill="#7A8A92" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">T-CRYPT / SYSTEMS LAB</text>
+  <text x="1224" y="32" text-anchor="end" fill="#7A8A92" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">AI  /  SECURITY  /  INFRASTRUCTURE</text>
+  <g transform="translate(56,88)"><rect width="104" height="104" fill="none" stroke="#29E8F7" stroke-width="4"/><path d="M22 34 L46 52 L22 70" fill="none" stroke="#29E8F7" stroke-width="9" stroke-linecap="square"/><rect x="54" y="66" width="30" height="9" fill="#E6ECEC"/></g>
+  <line x1="192" y1="88" x2="192" y2="232" stroke="#1E2A30"/>
+  <text x="224" y="148" fill="#E6ECEC" font-family="Archivo, Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="2">T-CRYPT</text>
+  <text x="226" y="188" fill="#29E8F7" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="9">TREVIN TINDALL</text>
+  <text x="226" y="228" fill="#E6ECEC" font-family="Inter, Arial, sans-serif" font-size="20">Local AI, security operations, and the hardware they run on.</text>
+  <text x="56" y="292" fill="#7A8A92" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">PHROURIOS SECURITY  /  PHROURIOS LABS  /  MALCAP</text>
+  <text x="1224" y="292" text-anchor="end" fill="#7A8A92" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">COLORADO / USAF VETERAN</text>
+</svg>
